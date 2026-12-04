@@ -3,820 +3,457 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>International Pilates Center | Classical Pilates in Charleston, SC</title>
-<meta name="description" content="Classical Pilates in downtown Charleston. Private instruction is the core, with duets, trios, group classes and Romana's Pilates International instructor training. By appointment only at 334 East Bay Street.">
-<meta property="og:title" content="International Pilates Center, Charleston">
-<meta property="og:description" content="Classical Pilates taught the way Joseph Pilates handed it down. Private lessons, duets, trios and group classes on East Bay Street.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://internationalpilatescenter.com/assets/jamie-vertical.2e99bd9ee60a46b01ee643343b5ccb6511402496b7d1543165b6d7856c8f3c6d.jpg">
+<title>International Pilates Center, Charleston: A Studio Journal</title>
+<meta name="description" content="Classical Pilates in downtown Charleston. Private instruction, duets, trios, group classes and Romana's Pilates International instructor training. By appointment only at 334 East Bay Street.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --sage:#7d8f6d; --sage-deep:#4c5c40; --sage-soft:#dfe6d3; --sage-pale:#eef1e6;
-  --cream:#faf6ec; --cream-deep:#f3ecda; --ink:#2c3324; --ink-soft:#5a6350;
-  --line:rgba(76,92,64,.22); --radius:18px;
-  --ease:cubic-bezier(0.22,1,0.36,1);
+  --cream:#F7F3EA; --paper:#FBF8F1; --ink:#2C2A24; --ink-soft:#57534A;
+  --sage:#7D8C6F; --sage-deep:#55624A; --sage-pale:#E6EBDD; --rule:#D8D2C2;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Outfit',Helvetica,Arial,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:auto}
-html.lenis,html.lenis body{height:auto}
-.lenis.lenis-smooth{scroll-behavior:auto!important}
-body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--ink);font-weight:300;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.08}
-img{max-width:100%;display:block}
-a{color:inherit}
-::selection{background:var(--sage-deep);color:var(--cream)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.kicker{font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--sage-deep);font-weight:500}
-.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:var(--sage);color:#fff}
+img{display:block;max-width:100%}
+a{color:var(--sage-deep);text-decoration:none}
+a:hover{text-decoration:underline}
 
-/* ---------- Preloader ---------- */
-#loader{position:fixed;inset:0;z-index:300;background:var(--sage-deep);color:var(--cream);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;transition:transform .9s var(--ease)}
-#loader.done{transform:translateY(-100%)}
-#loader .word{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,6vw,64px);font-weight:500;line-height:1.05;text-align:center;padding:0 20px}
-#loader .word em{font-style:italic;color:var(--sage-soft)}
-#loader .bar{width:min(280px,60vw);height:1px;background:rgba(250,246,236,.25);overflow:hidden}
-#loader .bar i{display:block;height:100%;width:0%;background:var(--cream)}
-#loader .pct{font-size:12px;letter-spacing:.3em;font-weight:600}
+/* reading progress rule */
+#progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--sage);transform-origin:0 50%;transform:scaleX(0);z-index:60}
 
-/* ---------- Nav ---------- */
-header.site-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,246,236,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 24px;max-width:1180px;margin:0 auto}
-.brand{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;letter-spacing:.02em;text-decoration:none;line-height:1.1}
-.brand span{color:var(--sage-deep)}
-.nav-links{display:flex;gap:30px;align-items:center}
-.nav-links a{text-decoration:none;font-size:.95rem;font-weight:400;position:relative}
-.nav-links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-5px;width:100%;height:1px;background:var(--sage-deep);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.nav-links a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
-.btn{display:inline-block;background:var(--sage-deep);color:var(--cream);padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.95rem;border:1px solid var(--sage-deep);cursor:pointer;font-family:'Outfit',sans-serif;transition:background .25s ease,color .25s ease;position:relative;overflow:hidden}
-.btn:hover{background:var(--sage);border-color:var(--sage)}
-.btn.ghost{background:transparent;color:var(--sage-deep)}
-.btn.ghost:hover{background:var(--sage-pale)}
-.btn:active{transform:scale(.96)}
-.btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s var(--ease)}
-.btn:hover::before{left:130%}
-.burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
-.burger span{display:block;width:26px;height:2px;background:var(--ink);margin:6px 0;transition:transform .3s ease,opacity .3s ease}
-.mobile-menu{display:none;flex-direction:column;gap:6px;padding:10px 24px 20px;border-top:1px solid var(--line);background:rgba(250,246,236,.97)}
-.mobile-menu a{text-decoration:none;padding:8px 0;font-size:1.05rem}
-.mobile-menu.open{display:flex}
+/* ---------- Masthead ---------- */
+.masthead{max-width:1180px;margin:0 auto;padding:34px clamp(20px,5vw,48px) 0}
+.mast-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--ink);padding-bottom:12px}
+.mast-name{font-family:var(--serif);font-weight:600;text-align:center;font-size:clamp(42px,7.6vw,92px);line-height:1.02;padding:26px 0 6px;letter-spacing:.005em}
+.mast-name em{font-style:italic;font-weight:500;color:var(--sage-deep)}
+.mast-dek{text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.4vw,25px);color:var(--ink-soft);max-width:56ch;margin:0 auto}
+.mast-contents{display:flex;justify-content:center;gap:clamp(18px,4vw,44px);flex-wrap:wrap;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);margin-top:26px;padding:12px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.mast-contents a{color:var(--ink);font-weight:500}
+.mast-contents a b{color:var(--sage-deep);font-weight:600;margin-right:7px}
+.mast-contents a:hover{color:var(--sage-deep);text-decoration:none}
 
-/* ---------- Hero ---------- */
-.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:center;padding:130px 0 70px;overflow:hidden}
-.ghost{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(120px,23.5vw,330px);line-height:.85;letter-spacing:.01em;color:transparent;-webkit-text-stroke:1.5px rgba(76,92,64,.22);white-space:nowrap;pointer-events:none;user-select:none;z-index:0}
-.hero-inner{position:relative;z-index:2}
-.hero-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:34px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(3.1rem,6.8vw,5.9rem);margin:0 0 22px;font-weight:500}
-.hero h1 .line{display:block;overflow:hidden}
-.hero h1 .line>span{display:inline-block}
-.hero h1 em{font-style:italic;color:var(--sage-deep)}
-#swap{display:inline-block;min-width:4.6ch}
-.hero .lede{font-size:1.16rem;color:var(--ink-soft);max-width:34rem}
-.hero-cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
-.hero-facts{display:flex;gap:44px;margin-top:46px;flex-wrap:wrap}
-.hero-facts .num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:600;color:var(--sage-deep);line-height:1}
-.hero-facts .lbl{font-size:.85rem;color:var(--ink-soft);margin-top:4px}
-.hero-photo{border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;box-shadow:0 30px 60px rgba(76,92,64,.22)}
-.hero-photo img{width:100%;height:560px;object-fit:cover}
-.hero-note{margin-top:16px;font-size:1.05rem;color:var(--ink-soft);text-align:center;font-style:italic;font-family:'Cormorant Garamond',serif}
-.scroll-hint{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);margin-top:44px}
-.scroll-hint i{display:block;width:1px;height:44px;background:rgba(76,92,64,.3);position:relative;overflow:hidden}
-.scroll-hint i::after{content:"";position:absolute;left:0;top:-100%;width:100%;height:100%;background:var(--sage-deep);animation:drip 1.8s var(--ease) infinite}
-@keyframes drip{to{top:100%}}
+/* ---------- Article frame ---------- */
+main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.col{max-width:68ch;margin:0 auto}
+article{padding:clamp(52px,7vw,84px) 0 0}
+.sec-head{max-width:68ch;margin:0 auto clamp(26px,3.4vw,40px)}
+.sec-kicker{display:flex;align-items:baseline;gap:16px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--sage-deep);font-weight:600}
+.sec-kicker::after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec-kicker .no{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:0}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(36px,4.6vw,54px);line-height:1.08;margin-top:10px}
+h2 em{font-style:italic;font-weight:500;color:var(--sage-deep)}
+.col p{font-size:18.5px;line-height:1.78;color:#3A372E;margin-bottom:1.35em}
+.col p.lede{font-size:21px;line-height:1.65}
+.dropcap::first-letter{font-family:var(--serif);font-weight:600;font-size:4.6em;float:left;line-height:.78;padding:8px 14px 0 0;color:var(--sage-deep)}
+.col p b, .col p strong{font-weight:600;color:var(--ink)}
+.lead-in{font-family:var(--serif);font-weight:700;font-size:1.12em;color:var(--sage-deep)}
 
-/* ---------- Marquee ---------- */
-.marquee-band{background:var(--sage-deep);color:var(--cream);overflow:hidden;padding:15px 0;transform:rotate(-1.1deg) scale(1.02)}
-.marquee{display:flex;width:max-content;animation:scrollx 30s linear infinite}
-.marquee-band:hover .marquee{animation-play-state:paused}
-.marquee span{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;padding:0 22px;white-space:nowrap}
-.marquee b{font-weight:400;color:var(--sage-soft)}
-@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* figures */
+figure{margin:2.2em auto}
+figure figcaption{font-size:13px;color:var(--ink-soft);letter-spacing:.04em;padding-top:10px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+figure figcaption b{color:var(--ink);font-weight:600}
+.col figure{max-width:100%}
+figure.side{float:right;width:min(300px,44%);margin:6px 0 18px 30px}
+@media(max-width:640px){figure.side{float:none;width:100%;margin:0 0 1.4em}}
+figure.side img{border-radius:4px}
+.breakout{margin:clamp(40px,6vw,72px) calc(50% - 50vw + 0px);max-width:none}
+.breakout img{width:100%;height:min(72vh,640px);object-fit:cover}
+.breakout figcaption{max-width:68ch;margin:0 auto;padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px);border-bottom:none}
 
-/* ---------- Sections ---------- */
-section{padding:110px 0}
-.sec-head{max-width:44rem;margin-bottom:48px}
-.sec-head h2{font-size:clamp(2.3rem,4.6vw,3.5rem);margin:14px 0 14px}
-.sec-head p{color:var(--ink-soft);font-size:1.08rem}
+/* pull quote */
+.pullquote{max-width:56ch;margin:clamp(44px,6vw,64px) auto;text-align:center;padding:0 10px}
+.pullquote::before{content:"";display:block;width:56px;height:1px;background:var(--sage);margin:0 auto 28px}
+.pullquote blockquote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(30px,4.4vw,46px);line-height:1.25;color:var(--ink)}
+.pullquote cite{display:block;margin-top:20px;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
+.pullquote::after{content:"";display:block;width:56px;height:1px;background:var(--sage);margin:28px auto 0}
 
-/* ---------- Pinned story ---------- */
-.story-sec{background:var(--sage-pale);padding:0}
-.story-pin{min-height:100svh;display:none;align-items:center;padding:110px 0}
-.story-pin.active{display:flex}
-.story-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(30px,5vw,72px);align-items:center;width:100%}
-.story-visual{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(76,92,64,.2);height:min(68vh,600px)}
-.story-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
-.story-visual img:first-child{opacity:1}
-.story-count{font-size:12px;letter-spacing:.26em;font-weight:600;text-transform:uppercase;color:var(--sage-deep)}
-.story-copy h2{font-size:clamp(2.4rem,4.8vw,3.8rem);margin:16px 0 18px}
-.story-copy h2 em{font-style:italic;color:var(--sage-deep)}
-.story-copy p{color:var(--ink-soft);font-size:1.08rem;max-width:36rem}
-.story-progress{display:flex;gap:8px;margin-top:34px}
-.story-progress i{display:block;height:3px;width:64px;background:rgba(76,92,64,.2);border-radius:2px;overflow:hidden;position:relative}
-.story-progress i b{position:absolute;inset:0;background:var(--sage-deep);transform:scaleX(0);transform-origin:left}
-.story-static{display:none;padding:110px 0}
-.story-static.active{display:block}
-.story-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:10px}
-.story-step-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px}
-.story-step-card .n{font-family:'Cormorant Garamond',serif;font-size:2.6rem;color:var(--sage);line-height:1}
-.story-step-card h3{font-size:1.55rem;margin:12px 0 8px}
-.story-step-card p{color:var(--ink-soft);font-size:.98rem}
+/* ---------- Schedule table ---------- */
+.table-wrap{max-width:880px;margin:0 auto;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16.5px;background:var(--paper)}
+caption{text-align:left;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--ink-soft);padding-bottom:14px}
+thead th{font-family:var(--sans);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-align:left;color:var(--sage-deep);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:13px 16px 11px 0}
+tbody td{padding:17px 16px 17px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.55;color:#3A372E}
+tbody tr:last-child td{border-bottom:2px solid var(--ink)}
+td.fmt{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--ink);white-space:nowrap;padding-right:22px}
+td.fmt small{display:block;font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-deep);margin-top:3px}
+td.book{white-space:nowrap;font-weight:500;color:var(--ink)}
 
-/* ---------- About ---------- */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.about h2{font-size:clamp(2.2rem,4.4vw,3.3rem);margin:14px 0 18px}
-.about p{color:var(--ink-soft);margin-bottom:16px;font-size:1.05rem}
-.why-list{list-style:none;margin-top:10px}
-.why-list li{padding:20px 0;border-bottom:1px solid var(--line)}
-.why-list li:last-child{border-bottom:none}
-.why-list h3{font-size:1.5rem;margin-bottom:6px}
-.why-list p{margin:0;font-size:.98rem}
-.parallax-frame{border-radius:var(--radius);overflow:hidden;height:520px;box-shadow:0 24px 50px rgba(76,92,64,.18)}
-.parallax-frame img{width:100%;height:130%;object-fit:cover}
-.quote{margin-top:36px;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;color:var(--sage-deep);line-height:1.35}
-.quote small{display:block;font-family:'Outfit',sans-serif;font-style:normal;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;color:var(--ink-soft)}
-
-/* ---------- Formats / booking ---------- */
-.formats-sec{background:var(--cream-deep)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
-.card{background:#fffdf7;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;box-shadow:0 10px 30px rgba(76,92,64,.07);display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-.card:hover{transform:translateY(-5px);box-shadow:0 24px 44px -20px rgba(76,92,64,.3)}
-.card .tag{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:600}
-.card h3{font-size:1.9rem;margin:12px 0 10px}
-.card p{color:var(--ink-soft);font-size:.99rem;margin-bottom:18px}
-.card .price-note{font-weight:500;color:var(--sage-deep);font-size:.95rem;margin-top:auto;padding-top:6px}
-.card .book-btn{margin-top:18px;align-self:flex-start}
-.card .book-btn.chosen{background:var(--sage);border-color:var(--sage)}
-
-/* ---------- Booking bar ---------- */
-#bookbar{position:fixed;left:50%;bottom:22px;transform:translate(-50%,180%);z-index:120;background:var(--ink);color:var(--cream);border-radius:100px;padding:10px 10px 10px 26px;display:flex;align-items:center;gap:20px;box-shadow:0 24px 50px -18px rgba(44,51,36,.55);max-width:calc(100vw - 32px);transition:transform .55s var(--ease)}
-#bookbar.show{transform:translate(-50%,0)}
-#bookbar .b-info{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#bookbar .b-info b{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600}
-#bookbar .b-info span{display:block;font-size:.78rem;color:var(--sage-soft);white-space:nowrap}
-#bookbar button{background:var(--cream);color:var(--ink);border:0;padding:13px 24px;border-radius:100px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;cursor:pointer;font-family:'Outfit',sans-serif;white-space:nowrap}
-#bookbar button:active{transform:scale(.96)}
-
-/* ---------- Booking panel ---------- */
-#overlay{position:fixed;inset:0;z-index:200;background:rgba(44,51,36,.55);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center}
-#overlay.open{display:flex}
-.sheet{background:var(--cream);width:min(560px,100%);max-height:92svh;overflow:auto;border-radius:28px 28px 0 0;padding:34px clamp(22px,5vw,40px) 40px}
-.sheet h3{font-size:2.1rem}
-.sheet .s-sub{font-size:.95rem;color:var(--ink-soft);margin-top:6px;line-height:1.55}
-.s-summary{margin:22px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
-.s-summary .s-row{display:flex;justify-content:space-between;gap:14px;font-size:1rem;padding:4px 0}
-.s-summary .s-row span{color:var(--ink-soft);font-size:.9rem}
-.sheet label{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin:18px 0 8px;color:var(--sage-deep)}
-.sheet input,.sheet select,.sheet textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:#fffdf7;font-family:'Outfit',sans-serif;font-size:1rem;color:var(--ink)}
-.sheet textarea{min-height:76px;resize:vertical}
-.sheet .place{width:100%;margin-top:26px;background:var(--sage-deep);color:var(--cream);border:0;padding:17px;border-radius:100px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;cursor:pointer;font-family:'Outfit',sans-serif}
-.sheet .place:active{transform:scale(.97)}
-.sheet .cancel{width:100%;margin-top:10px;background:transparent;border:0;padding:10px;font-size:.92rem;font-weight:500;cursor:pointer;color:var(--ink-soft);font-family:'Outfit',sans-serif}
-#confirmBox{display:none;text-align:center;padding:16px 0 4px}
-#confirmBox .tick{width:70px;height:70px;border-radius:50%;background:var(--sage-deep);color:var(--cream);display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto 18px}
-#confirmBox h4{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:500}
-#confirmBox p{font-size:.98rem;line-height:1.6;color:var(--ink-soft);margin-top:10px}
-#confirmBox .ref{font-weight:700;letter-spacing:.14em;color:var(--ink)}
+/* ---------- Request a session ---------- */
+.request{max-width:880px;margin:clamp(44px,6vw,64px) auto 0;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--sage-deep);padding:clamp(28px,4.5vw,48px)}
+.request h3{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.4vw,38px);line-height:1.15}
+.request h3 em{font-style:italic;color:var(--sage-deep);font-weight:500}
+.request .r-sub{margin-top:10px;font-size:16.5px;color:var(--ink-soft);line-height:1.65;max-width:56ch}
+.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin-top:28px}
+@media(max-width:640px){.r-grid{grid-template-columns:1fr}}
+.r-grid .full{grid-column:1/-1}
+label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);margin-bottom:8px}
+input,select{width:100%;padding:13px 15px;border:1px solid #C9C2AE;border-radius:3px;background:#fff;font-family:var(--sans);font-size:16px;font-weight:400;color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+.r-btn{margin-top:26px;width:100%;background:var(--sage-deep);color:#fff;border:0;padding:16px 20px;font-family:var(--sans);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;cursor:pointer;border-radius:3px;transition:background .3s,transform .15s}
+.r-btn:hover{background:var(--sage)}
+.r-btn:active{transform:scale(.98)}
+.r-note{margin-top:14px;font-size:13.5px;color:var(--ink-soft);text-align:center}
+#confirm{display:none;margin-top:26px;border:1px solid var(--sage);background:var(--sage-pale);padding:22px 24px;font-size:16.5px;line-height:1.65}
+#confirm b{font-weight:600}
+#confirm .ref{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--sage-deep)}
 
 /* ---------- FAQ ---------- */
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-q{width:100%;background:none;border:none;text-align:left;padding:24px 6px;font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.faq-q .plus{font-family:'Outfit',sans-serif;font-size:1.4rem;color:var(--sage-deep);transition:transform .3s ease}
-.faq-item.open .faq-q .plus{transform:rotate(45deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
-.faq-a p{padding:0 6px 26px;color:var(--ink-soft);max-width:46rem}
+.faq{max-width:68ch;margin:0 auto}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq details:first-of-type{border-top:1px solid var(--rule)}
+.faq summary{font-family:var(--serif);font-weight:600;font-size:23px;padding:20px 34px 20px 0;cursor:pointer;list-style:none;position:relative;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--serif);font-size:28px;color:var(--sage-deep);transition:transform .35s}
+.faq details[open ] summary::after{transform:rotate(45deg)}
+.faq .a{overflow:hidden;transition:height .45s cubic-bezier(.22,1,.36,1)}
+.faq .a p{font-size:17px;line-height:1.7;color:#3A372E;padding:0 0 22px;max-width:60ch}
 
-/* ---------- Footer ---------- */
-footer{background:var(--sage-deep);color:var(--cream);padding:80px 0 0;overflow:hidden}
-.foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
-footer h3{font-size:1.6rem;margin-bottom:10px;color:var(--cream)}
-footer p,footer a{color:var(--sage-soft);font-size:.98rem}
-.big-word{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(70px,15.5vw,220px);line-height:.85;text-align:center;color:transparent;-webkit-text-stroke:1.5px rgba(250,246,236,.32);user-select:none;padding:56px 10px 8px;white-space:nowrap}
-.credit{text-align:center;padding:14px 20px 30px;font-size:.85rem;color:var(--sage-soft)}
-.float-mail{position:fixed;right:22px;bottom:22px;z-index:90;background:var(--sage-deep);color:var(--cream);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 14px 30px rgba(44,51,36,.35);font-size:1.35rem}
-.float-mail:active{transform:scale(.96)}
+/* ---------- Footnotes & footer ---------- */
+.footnotes{max-width:68ch;margin:clamp(52px,7vw,80px) auto 0;border-top:1px solid var(--ink);padding-top:22px}
+.footnotes p{font-size:13.5px;line-height:1.75;color:var(--ink-soft);margin-bottom:.7em}
+.footnotes b{color:var(--ink);font-weight:600}
+footer{max-width:1180px;margin:clamp(48px,6vw,72px) auto 0;padding:0 clamp(20px,5vw,48px) 44px}
+.foot-rule{border-top:3px double var(--ink);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--ink-soft)}
+.foot-rule .brandline{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--ink)}
 
-@media(max-width:860px){
-  .nav-links{display:none}
-  .burger{display:block}
-  .hero-grid,.about-grid,.story-grid{grid-template-columns:1fr}
-  .hero-photo img{height:420px}
-  .parallax-frame{height:380px}
-  .story-visual{height:46vh}
-  section{padding:70px 0}
-  #bookbar .b-info span{display:none}
+/* quiet motion */
+.rv{opacity:1}
+@media (prefers-reduced-motion: no-preference){
+  .rv-init{opacity:0;transform:translateY(14px)}
+  .rv-init img{transform:scale(1.045)}
 }
-@media(prefers-reduced-motion:reduce){
-  .marquee{animation:none}
-  .scroll-hint i::after{animation:none}
-  #loader{transition:none}
-}
+.rv{transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.rv img{transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.rv.shown{opacity:1;transform:none}
+.rv.shown img{transform:none}
 </style>
-<noscript><style>#loader{display:none}.story-static{display:block}.story-static.active{display:block}</style></noscript>
 </head>
 <body>
 
-<div id="loader" aria-hidden="true">
-  <div class="word">International <em>Pilates</em> Center</div>
-  <div class="bar"><i id="loadbar"></i></div>
-  <div class="pct"><span id="loadpct">0</span>%</div>
-</div>
+<div id="progress" aria-hidden="true"></div>
 
-<header class="site-nav">
-  <div class="nav">
-    <a class="brand" href="#top">International <span>Pilates</span> Center</a>
-    <nav class="nav-links">
-      <a href="#story">Your First Session</a>
-      <a href="#about">The Studio</a>
-      <a href="#formats">Ways to Train</a>
-      <a href="#faq">Questions</a>
-      <a class="btn" href="#formats">Book a session</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+<header class="masthead">
+  <div class="mast-top">
+    <span>Charleston, South Carolina</span>
+    <span>A studio journal</span>
+    <span>By appointment only</span>
   </div>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#story">Your First Session</a>
-    <a href="#about">The Studio</a>
-    <a href="#formats">Ways to Train</a>
-    <a href="#faq">Questions</a>
-    <a href="#formats">Book a session</a>
-  </div>
+  <h1 class="mast-name">The International<br><em>Pilates</em> Center</h1>
+  <p class="mast-dek">Classical Pilates, taught the way Joseph Pilates handed it down, in one spacious room on East Bay Street.</p>
+  <nav class="mast-contents" aria-label="Contents">
+    <a href="#studio"><b>01</b>The Studio</a>
+    <a href="#sessions"><b>02</b>The Sessions</a>
+    <a href="#week"><b>03</b>The Week</a>
+    <a href="#questions"><b>04</b>Questions</a>
+  </nav>
 </header>
 
-<main id="top">
+<main>
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="ghost" aria-hidden="true">CONTROL</div>
-    <div class="wrap hero-inner">
-      <div class="hero-top">
-        <span class="label" data-hero>Classical Pilates · Charleston, SC</span>
-        <span class="label" data-hero>By appointment only</span>
-      </div>
-      <div class="hero-grid">
-        <div>
-          <h1>
-            <span class="line"><span>Take <em id="swap">Private</em></span></span>
-            <span class="line"><span>instruction.</span></span>
-          </h1>
-          <p class="lede" data-hero>Joseph Pilates called his method Contrology, the complete coordination of body, mind and spirit. This studio teaches it the way he handed it down: one spacious room on East Bay Street, fully equipped with Gratz apparatus, and teachers who tailor every session to your body.</p>
-          <div class="hero-cta" data-hero>
-            <a class="btn" href="#formats">Book a session</a>
-            <a class="btn ghost" href="#story">Your first session</a>
-          </div>
-          <div class="hero-facts" data-hero>
-            <div><div class="num"><span class="count" data-count="30">30</span></div><div class="lbl">years of Pilates experience</div></div>
-            <div><div class="num"><span class="count" data-count="600">600</span></div><div class="lbl">hour instructor training program</div></div>
-            <div><div class="num"><span class="count" data-count="5">5</span></div><div class="lbl">teachers in the studio</div></div>
-          </div>
-          <span class="scroll-hint" data-hero><i></i>Scroll</span>
-        </div>
-        <div>
-          <div class="hero-photo" id="heroPhoto">
-            <img src="https://internationalpilatescenter.com/assets/jamie-vertical.2e99bd9ee60a46b01ee643343b5ccb6511402496b7d1543165b6d7856c8f3c6d.jpg" alt="Jamie Trout demonstrating Pilates on the apparatus at International Pilates Center">
-          </div>
-          <p class="hero-note">Jamie Trout, owner and Master Teacher Trainer, on the apparatus.</p>
-        </div>
-      </div>
+  <!-- 01 THE STUDIO -->
+  <article id="studio">
+    <div class="sec-head rv">
+      <div class="sec-kicker"><span class="no">01</span> The Studio</div>
+      <h2>One room, fully equipped, <em>thirty years</em> of practice</h2>
     </div>
+    <div class="col">
+      <p class="lede dropcap rv">There is no front desk production here, no rows of machines waiting for a crowd. The International Pilates Center is a single, spacious studio in downtown Charleston where the work is the original work: Contrology, the complete coordination of body, mind and spirit, taught on the apparatus Joseph Pilates designed and in the order he designed it to be learned.</p>
+      <figure class="side rv">
+        <img src="https://internationalpilatescenter.com/assets/jamie-vertical.2e99bd9ee60a46b01ee643343b5ccb6511402496b7d1543165b6d7856c8f3c6d.jpg" alt="Jamie Trout demonstrating Pilates on the apparatus at International Pilates Center">
+        <figcaption><b>Jamie Trout</b>, owner and Master Teacher Trainer, on the apparatus.</figcaption>
+      </figure>
+      <p class="rv">The studio is led by <strong>Jamie Trout</strong>, a Master Teacher Trainer with thirty years of Pilates experience, and staffed by five teachers. It is Charleston's only certified Romana's Pilates International instructor training center, which means the method taught here is the method as Romana Kryzanowska, Joseph Pilates' own protégée, carried it forward: precise, progressive and tailored to the body in front of the teacher.</p>
+      <p class="rv">Every piece of apparatus in the room is by Gratz, the original manufacturer: reformers, Cadillacs, ladder barrels, the high chair, spine correctors and Wunda chairs. The equipment matters because the exercises were written for it, and the studio keeps the full set so a session is never a compromise.</p>
+      <p class="rv">Sessions run by appointment only. That is not a formality. It is how the studio keeps every hour of teaching focused on one person, or one small group, at a time.</p>
+    </div>
+
+    <div class="pullquote rv">
+      <blockquote>Contrology is the complete coordination of body, mind and spirit.</blockquote>
+      <cite>Joseph Pilates, from the studio's own pages</cite>
+    </div>
+
+    <figure class="breakout rv">
+      <img src="https://internationalpilatescenter.com/assets/ipc-visit-instruction.438bc5514df5dff95f7014b0696cef4f9c354dfdae4c02a11200ce5e4dfd7e51.jpg" alt="A private lesson in progress at International Pilates Center">
+      <figcaption><b>Instruction.</b> A private lesson in progress. Private teaching is the core of the studio, and every format below begins from it.</figcaption>
+    </figure>
+  </article>
+
+  <!-- 02 THE SESSIONS -->
+  <article id="sessions">
+    <div class="sec-head rv">
+      <div class="sec-kicker"><span class="no">02</span> The Sessions</div>
+      <h2>Six ways in, <em>one</em> method</h2>
+    </div>
+    <div class="col">
+      <p class="rv"><span class="lead-in">Private Instruction</span> is the core of the studio and the place most people begin. One teacher, one student, the full apparatus, and a programme built around your body and changed as you change. If you are unsure which format suits you, the studio's advice is simple: start here, or write and ask.</p>
+      <p class="rv"><span class="lead-in">Duet and Trio Lessons</span> bring the same teaching to two or three students at a similar level. The work stays personal, the energy of a small group carries it, and partners often find they keep each other honest about showing up.</p>
+      <p class="rv"><span class="lead-in">Move at Your Level</span> group classes run for students who know the basics and want the rhythm of a class without losing the classical order of the exercises. <span class="lead-in">Online Instruction</span> carries the teaching beyond Charleston, for students travelling or living further away who still want their teacher's eyes on their mat work.</p>
+      <p class="rv"><span class="lead-in">Workshops</span> run through the year for students and teachers who want to go deeper on a theme. And for those who want to teach, the studio runs the <span class="lead-in">Romana's Pilates International Instructor Training Program</span>, a 600-hour comprehensive certification, taught here in full. It is the same training the studio's own teachers came through.</p>
+    </div>
+  </article>
+
+  <!-- 03 THE WEEK -->
+  <article id="week">
+    <div class="sec-head rv">
+      <div class="sec-kicker"><span class="no">03</span> The Week</div>
+      <h2>How a week at the studio <em>is arranged</em></h2>
+    </div>
+    <div class="col">
+      <p class="rv">There is no drop-in timetable, because there are no drop-ins. The week is built appointment by appointment: private lessons at the hours their students keep, duets and trios where partners share a slot, classes gathered at their level. When sessions fill, a waitlist runs, and the studio works through it in order. The table below is the whole offer, plainly set out.</p>
+    </div>
+    <div class="table-wrap rv">
+      <table>
+        <caption>The studio's formats, who they suit, and how each one is booked.</caption>
+        <thead>
+          <tr><th scope="col">Format</th><th scope="col">Who it suits</th><th scope="col">How to book</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="fmt">Private Instruction<small>The core</small></td>
+            <td>Beginners, and anyone with a body that needs individual attention. The recommended starting point.</td>
+            <td class="book">By appointment · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Duet Lessons<small>Two students</small></td>
+            <td>Partners or friends at a similar level who want private teaching, shared.</td>
+            <td class="book">By appointment · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Trio Lessons<small>Three students</small></td>
+            <td>Small groups who know the basics and want to progress together.</td>
+            <td class="book">By appointment · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Move at Your Level<small>Group class</small></td>
+            <td>Students with the fundamentals in place, ready for the pace of a class.</td>
+            <td class="book">By appointment · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Online Instruction<small>Remote</small></td>
+            <td>Students travelling, or outside Charleston, who want to keep their teacher.</td>
+            <td class="book">By appointment · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Workshops<small>Through the year</small></td>
+            <td>Students and teachers going deeper on a single theme.</td>
+            <td class="book">Announced in studio · Price confirmed when you book</td>
+          </tr>
+          <tr>
+            <td class="fmt">Instructor Training<small>600 hours</small></td>
+            <td>Future teachers. The full Romana's Pilates International certification.</td>
+            <td class="book">By application · Write to the studio</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="request rv">
+      <h3>Request a <em>session</em></h3>
+      <p class="r-sub">Choose a format, leave your details and a time that suits you. Your request opens as an email addressed to the studio, with everything filled in and a reference number attached. The studio replies to confirm, or offers the waitlist if the hour is full.</p>
+      <form id="reqForm" novalidate>
+        <div class="r-grid">
+          <div class="full">
+            <label for="fFormat">Format</label>
+            <select id="fFormat" required>
+              <option>Private Instruction</option>
+              <option>Duet Lesson (two students)</option>
+              <option>Trio Lesson (three students)</option>
+              <option>Move at Your Level group class</option>
+              <option>Online Instruction</option>
+              <option>Workshop</option>
+              <option>Instructor Training Program (600-hour)</option>
+              <option>Not sure yet, I would like advice</option>
+            </select>
+          </div>
+          <div>
+            <label for="fName">Your name</label>
+            <input id="fName" type="text" autocomplete="name" placeholder="Your full name" required>
+          </div>
+          <div>
+            <label for="fPhone">Phone</label>
+            <input id="fPhone" type="tel" autocomplete="tel" placeholder="(843) 000-0000" required>
+          </div>
+          <div>
+            <label for="fDate">Preferred date</label>
+            <input id="fDate" type="date" required>
+          </div>
+          <div>
+            <label for="fTime">Preferred time</label>
+            <select id="fTime" required>
+              <option>Early morning</option>
+              <option>Morning</option>
+              <option>Midday</option>
+              <option>Afternoon</option>
+              <option>Evening</option>
+            </select>
+          </div>
+        </div>
+        <button class="r-btn" type="submit">Send the request to the studio</button>
+        <p class="r-note">By appointment only. If your hour is taken, the studio will offer the waitlist.</p>
+      </form>
+      <div id="confirm" role="status"></div>
+    </div>
+  </article>
+
+  <!-- 04 QUESTIONS -->
+  <article id="questions">
+    <div class="sec-head rv">
+      <div class="sec-kicker"><span class="no">04</span> Questions</div>
+      <h2>Asked, <em>and answered</em></h2>
+    </div>
+    <div class="faq rv">
+      <details>
+        <summary>How do I book a session?</summary>
+        <div class="a"><p>Every session is by appointment. Use the request form above, call (843) 852-2722, or email info@internationalpilatescenter.com. The studio confirms your hour directly with you.</p></div>
+      </details>
+      <details>
+        <summary>I have never done Pilates. Where do I start?</summary>
+        <div class="a"><p>With a private lesson. Private instruction is the core of the studio, and it is how the teachers learn your body before anything else. If you are torn between formats, write to the studio and they will talk it through with you.</p></div>
+      </details>
+      <details>
+        <summary>What if the session I want is full?</summary>
+        <div class="a"><p>The studio runs a waitlist when sessions fill. Leave your request anyway, and they will work through the list in order as hours open up.</p></div>
+      </details>
+      <details>
+        <summary>Where do I park?</summary>
+        <div class="a"><p>Free parking is available in the East Bay Deli lot. The studio is at 334 East Bay Street, Suite I, in downtown Charleston.</p></div>
+      </details>
+      <details>
+        <summary>Can I train to teach here?</summary>
+        <div class="a"><p>Yes. This is Charleston's only certified Romana's Pilates International training center, and the full 600-hour comprehensive instructor training program runs here. Write to the studio to ask about applying.</p></div>
+      </details>
+      <details>
+        <summary>How much does a session cost?</summary>
+        <div class="a"><p>The studio confirms the price when you book, since it depends on the format you choose. Nothing is charged before your appointment is confirmed.</p></div>
+      </details>
+    </div>
+  </article>
+
+  <div class="footnotes rv">
+    <p><b>Notes.</b> 1. The studio: International Pilates Center, 334 East Bay Street, Suite I, Charleston, SC 29401. Telephone (843) 852-2722. Email info@internationalpilatescenter.com.</p>
+    <p>2. Apparatus by Gratz: reformers, Cadillacs, ladder barrels, high chair, spine correctors, Wunda chairs and magic circles. Free parking in the East Bay Deli lot.</p>
+    <p>3. Instructor training is the Romana's Pilates International comprehensive program, 600 hours. This studio is its only certified center in Charleston.</p>
   </div>
-
-  <div class="marquee-band" aria-hidden="true">
-    <div class="marquee" id="marquee">
-      <span>Private Instruction <b>·</b></span><span>Duet Lessons <b>·</b></span><span>Trio Lessons <b>·</b></span><span>Group Pilates Classes <b>·</b></span><span>Online Instruction <b>·</b></span><span>Workshops <b>·</b></span><span>Instructor Training <b>·</b></span>
-    </div>
-  </div>
-
-  <!-- PINNED STORY: YOUR FIRST SESSION -->
-  <section class="story-sec" id="story">
-    <div class="story-pin" id="storyPin">
-      <div class="wrap story-grid">
-        <div class="story-copy">
-          <div class="story-count" id="sCount">Step 01 / 03</div>
-          <h2 id="sTitle">Arrive and <em>assess.</em></h2>
-          <p id="sDesc">You arrive at 334 East Bay Street, where free parking waits in the East Bay Deli lot. Before you touch the apparatus, your teacher talks through your body, your experience and what you want from the work, so the session is built around you from the first minute.</p>
-          <div class="story-progress" aria-hidden="true">
-            <i><b id="sBar0"></b></i><i><b id="sBar1"></b></i><i><b id="sBar2"></b></i>
-          </div>
-        </div>
-        <div class="story-visual">
-          <img id="sImg0" src="https://internationalpilatescenter.com/assets/jamie-vertical.2e99bd9ee60a46b01ee643343b5ccb6511402496b7d1543165b6d7856c8f3c6d.jpg" alt="Jamie Trout on the apparatus at International Pilates Center">
-          <img id="sImg1" src="https://internationalpilatescenter.com/assets/ipc-visit-instruction.438bc5514df5dff95f7014b0696cef4f9c354dfdae4c02a11200ce5e4dfd7e51.jpg" alt="Hands-on Pilates instruction inside the studio">
-          <img id="sImg2" src="https://internationalpilatescenter.com/assets/jamie-vertical.2e99bd9ee60a46b01ee643343b5ccb6511402496b7d1543165b6d7856c8f3c6d.jpg" alt="Classical Pilates practice on Gratz apparatus">
-        </div>
-      </div>
-    </div>
-    <div class="story-static wrap" id="storyStatic">
-      <div class="sec-head">
-        <p class="kicker">Your first session</p>
-        <h2>Three steps into the studio.</h2>
-      </div>
-      <div class="story-steps">
-        <div class="story-step-card">
-          <div class="n">01</div>
-          <h3>Arrive and assess</h3>
-          <p>You arrive at 334 East Bay Street, where free parking waits in the East Bay Deli lot. Your teacher talks through your body, your experience and what you want from the work, so the session is built around you from the first minute.</p>
-        </div>
-        <div class="story-step-card">
-          <div class="n">02</div>
-          <h3>The apparatus</h3>
-          <p>Reformers, Cadillacs, ladder barrels, a high chair, spine correctors, Wunda chairs and magic circles. Every teacher knows each piece of Gratz apparatus, so the exercises chosen are the ones that best suit your body.</p>
-        </div>
-        <div class="story-step-card">
-          <div class="n">03</div>
-          <h3>Your programme</h3>
-          <p>Private instruction stays at the core, with duets, trios and group classes as your practice grows. Sessions are by appointment only, and when the studio is full, a waitlist runs.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="wrap about-grid">
-      <div class="reveal">
-        <p class="kicker">About the studio</p>
-        <h2>A classical practice with deep roots.</h2>
-        <p>International Pilates Center teaches the work the way Joseph Pilates handed it down, through the teaching of his protégé Romana Kryzanowska. The studio is one open room, the first fully equipped Gratz Pilates studio in Charleston.</p>
-        <p>Inside you will find reformers, Cadillacs, ladder barrels, a high chair, spine correctors, Wunda chairs, magic circles and more. Every teacher knows how to use each apparatus, so the exercises chosen for you are the ones that best suit your body. At times all five teachers are working with their clients; at others, it may be just you and your teacher.</p>
-        <ul class="why-list">
-          <li>
-            <h3>Truly individual instruction</h3>
-            <p>Private, one-on-one classical Pilates, where an instructor can observe your movement and adapt the work to your body, experience and goals.</p>
-          </li>
-          <li>
-            <h3>A certified training center</h3>
-            <p>Charleston's only certified Romana's Pilates International teacher training center. Every teacher at the studio completed the Romana's Pilates International Instructor Training Program.</p>
-          </li>
-          <li>
-            <h3>Fully equipped with Gratz apparatus</h3>
-            <p>The full classical apparatus line, so your program can move across the equipment as your practice grows.</p>
-          </li>
-        </ul>
-        <p class="quote">"Contrology is the complete coordination of the body, mind and spirit."<small>Joseph Pilates, Return to Life Through Contrology</small></p>
-      </div>
-      <div class="parallax-frame reveal">
-        <img id="parallaxImg" src="https://internationalpilatescenter.com/assets/ipc-visit-instruction.438bc5514df5dff95f7014b0696cef4f9c354dfdae4c02a11200ce5e4dfd7e51.jpg" alt="Hands-on Pilates instruction with small weights inside the studio">
-      </div>
-    </div>
-  </section>
-
-  <!-- SESSION FORMATS + BOOKING -->
-  <section class="formats-sec" id="formats">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker">Ways to train</p>
-        <h2>Choose your format, then book it.</h2>
-        <p>Private instruction remains the core focus. Pick the format that fits you and send a booking request straight to the studio. Price is confirmed when you book, and if you are unsure which format suits you, the studio will help you choose.</p>
-      </div>
-      <div class="cards" id="cards">
-        <article class="card reveal-card">
-          <p class="tag">Personalized</p>
-          <h3>Private Instruction</h3>
-          <p>One-on-one instruction with a fully custom program built around your body's needs and individual skill level. Beginners are welcome here, where the lesson is adapted to you.</p>
-          <p class="price-note">Price confirmed when you book</p>
-          <button class="btn book-btn" type="button" data-format="Private Instruction">Book this</button>
-        </article>
-        <article class="card reveal-card">
-          <p class="tag">Two or three people</p>
-          <h3>Duet and Trio Lessons</h3>
-          <p>Tailored sessions for two or three individuals with similar physical experience, adapted to the group's skill level. An intimate format that keeps the work personal.</p>
-          <p class="price-note">Price confirmed when you book</p>
-          <button class="btn book-btn" type="button" data-format="Duet or Trio Lesson">Book this</button>
-        </article>
-        <article class="card reveal-card">
-          <p class="tag">Group Pilates classes</p>
-          <h3>Move at Your Level</h3>
-          <p>Practice alongside others in a group Pilates class. The studio offers a few group classes during the week for clients comfortable with the concepts and exercises that suit their body.</p>
-          <p class="price-note">Price confirmed when you book</p>
-          <button class="btn book-btn" type="button" data-format="Move at Your Level group class">Book this</button>
-        </article>
-        <article class="card reveal-card">
-          <p class="tag">From anywhere</p>
-          <h3>Online Instruction</h3>
-          <p>Classical Pilates instruction delivered online, part of the studio's regular offer alongside in-person lessons and workshops.</p>
-          <p class="price-note">Price confirmed when you book</p>
-          <button class="btn book-btn" type="button" data-format="Online Instruction">Book this</button>
-        </article>
-        <article class="card reveal-card">
-          <p class="tag">600-hour comprehensive program</p>
-          <h3>Instructor Training</h3>
-          <p>The Romana's Pilates International Instructor Training Program: a structured, fully comprehensive program with performance assessments across every piece of Pilates equipment, supported by manuals, workshops and a global network of instructor trainers.</p>
-          <p class="price-note">Ask the studio about entry and pricing</p>
-          <button class="btn book-btn" type="button" data-format="Instructor Training Program">Book this</button>
-        </article>
-        <article class="card reveal-card">
-          <p class="tag">Deepen your practice</p>
-          <h3>Workshops</h3>
-          <p>Teacher training and workshops in Charleston, led by leveled instructors including Jamie Trout, a Level 2 Teacher Trainer qualified to teach the Basic and Intermediate Seminars.</p>
-          <p class="price-note">Ask the studio for upcoming dates</p>
-          <button class="btn book-btn" type="button" data-format="Workshop">Book this</button>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker">Before your first visit</p>
-        <h2>Questions, answered.</h2>
-      </div>
-      <div class="reveal">
-        <div class="faq-item">
-          <button class="faq-q">Can beginners take Pilates here?<span class="plus">+</span></button>
-          <div class="faq-a"><p>Yes. Beginners are welcome in private instruction, where the lesson is adapted to individual skill level. Contact the studio if you would like help choosing a booking.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">What makes this studio different?<span class="plus">+</span></button>
-          <div class="faq-a"><p>The core focus is private, one-on-one classical Pilates, with duets and trios offering a similarly intimate, tailored experience. The studio is Charleston's only certified Romana's Pilates International teacher training center, and it is fully equipped with Gratz apparatus.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Does the studio have reformers?<span class="plus">+</span></button>
-          <div class="faq-a"><p>Yes. The East Bay Street studio has reformers and other Gratz apparatus, including Cadillacs, ladder barrels, Wunda chairs and spine correctors. Ask which current lesson fits your experience and the equipment you want to work on.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">How does booking and pricing work?<span class="plus">+</span></button>
-          <div class="faq-a"><p>Visits are by appointment only, and price is confirmed when you book. Choose your format on this page and send a booking request, or call (843) 852-2722. A waitlist is available when sessions are full, and if no listed time works for you, contact the studio to ask about other options.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Is parking available?<span class="plus">+</span></button>
-          <div class="faq-a"><p>Free parking is available in the same parking lot as East Bay Deli. Contact the studio about entrance or accessibility needs before your visit.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">I am not sure which format to book. What should I do?<span class="plus">+</span></button>
-          <div class="faq-a"><p>Call (843) 852-2722 or email info@internationalpilatescenter.com and the studio will help you choose the format that fits your experience and goals.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <h3>International Pilates Center</h3>
-        <p>Classical Pilates in downtown Charleston.<br>By appointment only.</p>
-      </div>
-      <div>
-        <h3>Visit</h3>
-        <p>334 East Bay Street, Suite I<br>Charleston, SC 29401<br>Free parking in the East Bay Deli lot.</p>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <p>Phone: <a href="tel:+18438522722">(843) 852-2722</a><br>Email: <a href="mailto:info@internationalpilatescenter.com">info@internationalpilatescenter.com</a></p>
-      </div>
-    </div>
+  <div class="foot-rule">
+    <span class="brandline">The International Pilates Center</span>
+    <span>334 East Bay Street, Suite I, Charleston</span>
+    <span>Sample website built by Villesage</span>
   </div>
-  <div class="big-word" aria-hidden="true">CONTROL</div>
-  <p class="credit">Sample website built by Villesage</p>
 </footer>
-
-<!-- Booking bar -->
-<div id="bookbar" aria-live="polite">
-  <span class="b-info"><b id="barFormat">Private Instruction</b><span>Price confirmed when you book</span></span>
-  <button id="barContinue" type="button">Continue</button>
-</div>
-
-<!-- Booking panel -->
-<div id="overlay" role="dialog" aria-modal="true" aria-label="Booking panel">
-  <div class="sheet">
-    <div id="formBox">
-      <h3>Request your session</h3>
-      <p class="s-sub">Send the details to the studio by email. They will confirm your time and your price, and if the studio is full, they can add you to the waitlist.</p>
-      <div class="s-summary">
-        <div class="s-row"><div>Format</div><span id="sumFormat">Private Instruction</span></div>
-        <div class="s-row"><div>Studio</div><span>334 East Bay Street, Suite I, Charleston</span></div>
-        <div class="s-row"><div>Price</div><span>Confirmed when you book</span></div>
-      </div>
-      <label for="custName">Your name</label>
-      <input id="custName" type="text" placeholder="Your full name" autocomplete="name">
-      <label for="custPhone">Phone</label>
-      <input id="custPhone" type="tel" placeholder="Best number to reach you" autocomplete="tel">
-      <label for="custDate">Preferred date</label>
-      <input id="custDate" type="date">
-      <label for="custTime">Preferred time</label>
-      <select id="custTime">
-        <option>Morning</option>
-        <option>Midday</option>
-        <option>Afternoon</option>
-        <option>Evening</option>
-        <option>Flexible</option>
-      </select>
-      <label for="custNote">Anything the studio should know? (optional)</label>
-      <textarea id="custNote" placeholder="Your experience level, goals, or anything else"></textarea>
-      <button class="place" id="placeBtn" type="button">Send booking by email</button>
-      <button class="cancel" id="cancelBtn" type="button">Keep looking</button>
-    </div>
-    <div id="confirmBox">
-      <div class="tick">✓</div>
-      <h4>Booking prepared.</h4>
-      <p>Your booking request <span class="ref" id="orderRef">IPC-0000</span> just opened in your email app, addressed to the studio at info@internationalpilatescenter.com. Press send there and the studio will confirm your time and price. Prefer to talk? Call (843) 852-2722.</p>
-      <button class="cancel" id="doneBtn" type="button">Done</button>
-    </div>
-  </div>
-</div>
-
-<a class="float-mail" href="mailto:info@internationalpilatescenter.com" aria-label="Email the studio">&#9993;</a>
 
 <script>
 (function(){
-  "use strict";
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Preloader: count up, then lift the curtain ---------- */
-  var loader = document.getElementById('loader');
-  var loadpct = document.getElementById('loadpct');
-  var loadbar = document.getElementById('loadbar');
-  function finishLoad(){
-    loader.classList.add('done');
-    setTimeout(function(){ loader.style.display = 'none'; }, 1000);
-    document.dispatchEvent(new CustomEvent('ipc:loaded'));
+  /* reading progress rule */
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? (h.scrollTop / max) : 0) + ')';
   }
-  if (reduced) {
-    loadpct.textContent = '100'; loadbar.style.width = '100%';
-    loader.style.transition = 'none';
-    finishLoad();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* quiet reveals */
+  var els = document.querySelectorAll('.rv');
+  if (!reduced && 'IntersectionObserver' in window) {
+    els.forEach(function(el){ el.classList.add('rv-init'); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('shown'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){ io.observe(el); });
   } else {
-    var start = null;
-    function tick(ts){
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / 1100, 1);
-      var eased = 1 - Math.pow(1 - p, 2);
-      var v = Math.round(eased * 100);
-      loadpct.textContent = v; loadbar.style.width = v + '%';
-      if (p < 1) requestAnimationFrame(tick); else finishLoad();
-    }
-    requestAnimationFrame(tick);
-    /* Safety: never trap the visitor behind the curtain */
-    setTimeout(function(){ if (loader.style.display !== 'none') finishLoad(); }, 4000);
+    els.forEach(function(el){ el.classList.add('shown'); });
   }
 
-  /* ---------- Mobile menu ---------- */
-  var burger = document.getElementById('burger');
-  var menu = document.getElementById('mobileMenu');
-  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
-  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.classList.remove('open'); }); });
-
-  /* ---------- FAQ accordion ---------- */
-  document.querySelectorAll('.faq-item').forEach(function(item){
-    var q = item.querySelector('.faq-q');
-    var a = item.querySelector('.faq-a');
-    q.addEventListener('click', function(){
-      var open = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(function(o){
-        o.classList.remove('open');
-        o.querySelector('.faq-a').style.maxHeight = '0px';
+  /* FAQ: smooth open and close */
+  if (!reduced) {
+    document.querySelectorAll('.faq details').forEach(function(d){
+      var panel = d.querySelector('.a');
+      var summary = d.querySelector('summary');
+      summary.addEventListener('click', function(e){
+        e.preventDefault();
+        if (d.open) {
+          panel.style.height = panel.scrollHeight + 'px';
+          requestAnimationFrame(function(){
+            panel.style.height = '0px';
+            setTimeout(function(){ d.open = false; panel.style.height = ''; }, 460);
+          });
+        } else {
+          d.open = true;
+          panel.style.height = '0px';
+          requestAnimationFrame(function(){
+            panel.style.height = panel.scrollHeight + 'px';
+            setTimeout(function(){ panel.style.height = ''; }, 460);
+          });
+        }
       });
-      if (!open) {
-        item.classList.add('open');
-        a.style.maxHeight = a.scrollHeight + 'px';
-      }
     });
-  });
-
-  /* ---------- Marquee: duplicate content for a seamless loop ---------- */
-  var marquee = document.getElementById('marquee');
-  marquee.innerHTML += marquee.innerHTML;
-
-  /* ---------- Booking flow ---------- */
-  var chosen = null;
-  var bar = document.getElementById('bookbar');
-  var barFormat = document.getElementById('barFormat');
-  var overlay = document.getElementById('overlay');
-  var dateInput = document.getElementById('custDate');
-  if (dateInput) { dateInput.min = new Date().toISOString().split('T')[0]; }
-
-  document.querySelectorAll('.book-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      chosen = btn.getAttribute('data-format');
-      document.querySelectorAll('.book-btn').forEach(function(b){
-        b.classList.remove('chosen'); b.textContent = 'Book this';
-      });
-      btn.classList.add('chosen'); btn.textContent = 'Chosen ✓';
-      barFormat.textContent = chosen;
-      document.getElementById('sumFormat').textContent = chosen;
-      bar.classList.add('show');
-    });
-  });
-
-  function openSheet(){
-    if (!chosen) return;
-    document.getElementById('formBox').style.display = 'block';
-    document.getElementById('confirmBox').style.display = 'none';
-    overlay.classList.add('open');
-    if (window.gsap && !reduced) {
-      gsap.fromTo('.sheet', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power3.out' });
-    }
   }
-  function closeSheet(){ overlay.classList.remove('open'); }
-  document.getElementById('barContinue').addEventListener('click', openSheet);
-  document.getElementById('cancelBtn').addEventListener('click', closeSheet);
-  overlay.addEventListener('click', function(e){ if (e.target === overlay) closeSheet(); });
-  document.getElementById('doneBtn').addEventListener('click', function(){
-    closeSheet();
-    bar.classList.remove('show');
-    chosen = null;
-    document.querySelectorAll('.book-btn').forEach(function(b){
-      b.classList.remove('chosen'); b.textContent = 'Book this';
-    });
-  });
 
-  document.getElementById('placeBtn').addEventListener('click', function(){
-    var name = document.getElementById('custName').value.trim();
-    var phone = document.getElementById('custPhone').value.trim();
+  /* booking request */
+  var form = document.getElementById('reqForm');
+  var dateInput = document.getElementById('fDate');
+  var today = new Date();
+  var iso = today.toISOString().split('T')[0];
+  dateInput.min = iso;
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var format = document.getElementById('fFormat').value;
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
     var date = dateInput.value;
-    var time = document.getElementById('custTime').value;
-    var note = document.getElementById('custNote').value.trim();
-    if (!name) {
-      var f = document.getElementById('custName');
-      f.style.borderColor = '#b3402a'; f.focus();
-      if (window.gsap && !reduced) gsap.fromTo(f, { x: -6 }, { x: 0, duration: 0.4, ease: 'elastic.out(1, 0.35)' });
-      return;
-    }
+    var time = document.getElementById('fTime').value;
+    var firstBad = null;
+    [['fName', name], ['fPhone', phone], ['fDate', date]].forEach(function(pair){
+      var field = document.getElementById(pair[0]);
+      field.style.borderColor = pair[1] ? '' : '#B4552D';
+      if (!pair[1] && !firstBad) firstBad = field;
+    });
+    if (firstBad) { firstBad.focus(); return; }
+
     var ref = 'IPC-' + Math.floor(1000 + Math.random() * 9000);
-    var prettyDate = date;
-    if (date) {
-      var d = new Date(date + 'T12:00:00');
-      prettyDate = d.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-    }
+    var niceDate = date;
+    try {
+      niceDate = new Date(date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+    } catch (err) {}
     var lines = [
       'Hello International Pilates Center,',
       '',
-      'I would like to book a session.',
+      'I would like to request a session.',
       '',
-      'Booking reference: ' + ref,
-      'Format: ' + chosen,
+      'Format: ' + format,
       'Name: ' + name,
-      'Phone: ' + (phone || 'Not given'),
-      'Preferred date: ' + (prettyDate || 'Flexible'),
-      'Preferred time: ' + time
+      'Phone: ' + phone,
+      'Preferred date: ' + niceDate,
+      'Preferred time: ' + time,
+      '',
+      'Request reference: ' + ref,
+      '',
+      'Please confirm the appointment, or let me know about the waitlist if that time is full.'
     ];
-    if (note) lines.push('Notes: ' + note);
-    lines.push('', 'Please confirm my time and the price when you reply.', '', 'Thank you.');
     var href = 'mailto:info@internationalpilatescenter.com'
-      + '?subject=' + encodeURIComponent('Booking request ' + ref + ' from ' + name)
+      + '?subject=' + encodeURIComponent('Session request ' + ref + ': ' + format)
       + '&body=' + encodeURIComponent(lines.join('\n'));
     window.location.href = href;
-    document.getElementById('orderRef').textContent = ref;
-    document.getElementById('formBox').style.display = 'none';
-    document.getElementById('confirmBox').style.display = 'block';
+
+    var box = document.getElementById('confirm');
+    box.style.display = 'block';
+    box.innerHTML = '<b>Your request is ready to send.</b> Your email app should now open with the request addressed to the studio. Reference <span class="ref">' + ref + '</span>: ' + format + ', ' + niceDate + ', ' + time.toLowerCase() + '. The studio replies to confirm your appointment. If the email did not open, write to info@internationalpilatescenter.com and quote your reference.';
+    box.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
   });
-})();
-</script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-<script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var pinEl = document.getElementById('storyPin');
-  var staticEl = document.getElementById('storyStatic');
-
-  if (reduced || !window.gsap || !window.ScrollTrigger) {
-    /* Static path: everything visible, story shown as three cards */
-    staticEl.classList.add('active');
-    document.querySelectorAll('.count').forEach(function(el){
-      el.textContent = el.getAttribute('data-count');
-    });
-    return;
-  }
-  gsap.registerPlugin(ScrollTrigger);
-  pinEl.classList.add('active');
-
-  /* ---------- Lenis smooth scroll, tied into GSAP's ticker ---------- */
-  var lenis = null;
-  if (window.Lenis) {
-    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
-    lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add(function(t){ lenis.raf(t * 1000); });
-    gsap.ticker.lagSmoothing(0);
-  }
-  /* Anchor links ride the smooth scroll */
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click', function(e){
-      var id = a.getAttribute('href');
-      if (id.length > 1) {
-        var target = document.querySelector(id);
-        if (target) {
-          e.preventDefault();
-          if (lenis) lenis.scrollTo(target, { offset: -70 });
-          else target.scrollIntoView({ behavior: 'smooth' });
-        }
-      }
-    });
-  });
-
-  /* ---------- Hero entrance, played when the curtain lifts ---------- */
-  gsap.set('[data-hero]', { opacity: 0, y: 30 });
-  gsap.set('.hero h1 .line > span', { yPercent: 115 });
-  gsap.set('#heroPhoto', { clipPath: 'inset(100% 0 0 0 round 200px 200px 18px 18px)' });
-  gsap.set('#heroPhoto img', { scale: 1.2 });
-  gsap.set('.hero-note', { opacity: 0, y: 14 });
-  var heroPlayed = false;
-  function playHero(){
-    if (heroPlayed) return; heroPlayed = true;
-    var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-    tl.to('.hero h1 .line > span', { yPercent: 0, duration: 0.95, stagger: 0.12 })
-      .to('[data-hero]', { opacity: 1, y: 0, duration: 0.7, stagger: 0.09 }, '-=0.55')
-      .to('#heroPhoto', { clipPath: 'inset(0% 0 0 0 round 200px 200px 18px 18px)', duration: 1.05, ease: 'power3.inOut' }, '-=0.7')
-      .to('#heroPhoto img', { scale: 1, duration: 1.3, ease: 'power2.out' }, '<')
-      .to('.hero-note', { opacity: 1, y: 0, duration: 0.5 }, '-=0.6');
-    /* Count-up numbers (real published figures only) */
-    document.querySelectorAll('.count').forEach(function(el){
-      var target = parseInt(el.getAttribute('data-count'), 10);
-      var obj = { v: 0 };
-      gsap.to(obj, { v: target, duration: 1.6, ease: 'power2.out', delay: 0.4,
-        onUpdate: function(){ el.textContent = Math.round(obj.v); },
-        onComplete: function(){ el.textContent = target; } });
-    });
-  }
-  document.addEventListener('ipc:loaded', playHero);
-  setTimeout(playHero, 4500); /* safety if the loader event was missed */
-
-  /* ---------- Headline word swap: Private, Duet, Trio ---------- */
-  var words = ['Private', 'Duet', 'Trio'];
-  var swapEl = document.getElementById('swap'), wi = 0;
-  setInterval(function(){
-    wi = (wi + 1) % words.length;
-    gsap.to(swapEl, { yPercent: -60, opacity: 0, duration: 0.32, ease: 'power2.in', onComplete: function(){
-      swapEl.textContent = words[wi];
-      gsap.fromTo(swapEl, { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.38, ease: 'power3.out' });
-    } });
-  }, 2600);
-
-  /* ---------- Ghost word and hero photo drift on scroll ---------- */
-  gsap.to('.ghost', { yPercent: 22, ease: 'none',
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  gsap.to('#heroPhoto img', { yPercent: 6, ease: 'none',
-    scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-
-  /* ---------- Pinned story: Your first session, three steps ---------- */
-  var steps = [
-    { count: 'Step 01 / 03', title: 'Arrive and <em>assess.</em>',
-      desc: 'You arrive at 334 East Bay Street, where free parking waits in the East Bay Deli lot. Before you touch the apparatus, your teacher talks through your body, your experience and what you want from the work, so the session is built around you from the first minute.' },
-    { count: 'Step 02 / 03', title: 'The <em>apparatus.</em>',
-      desc: 'Reformers, Cadillacs, ladder barrels, a high chair, spine correctors, Wunda chairs and magic circles, the full Gratz line. Every teacher knows each piece, so the exercises chosen for you are the ones that best suit your body.' },
-    { count: 'Step 03 / 03', title: 'Your <em>programme.</em>',
-      desc: 'From that first session, a programme takes shape around you. Private instruction stays at the core, with duets, trios and group classes as your practice grows. Sessions are by appointment only, and when the studio is full, a waitlist runs.' }
-  ];
-  var current = 0;
-  var titleEl = document.getElementById('sTitle');
-  var descEl = document.getElementById('sDesc');
-  var countEl = document.getElementById('sCount');
-  function showStep(i){
-    if (i === current) return;
-    current = i;
-    var s = steps[i];
-    gsap.to([titleEl, descEl, countEl], { y: -14, opacity: 0, duration: 0.28, stagger: 0.04, ease: 'power2.in', onComplete: function(){
-      titleEl.innerHTML = s.title;
-      descEl.textContent = s.desc;
-      countEl.textContent = s.count;
-      gsap.to([titleEl, descEl, countEl], { y: 0, opacity: 1, duration: 0.45, stagger: 0.05, ease: 'power3.out' });
-    } });
-    steps.forEach(function(_, j){
-      gsap.to('#sImg' + j, { opacity: j === i ? 1 : 0, scale: j === i ? 1 : 1.06, duration: 0.7, ease: 'power2.out' });
-      gsap.to('#sBar' + j, { scaleX: j < i ? 1 : 0, duration: 0.4, ease: 'power2.out' });
-    });
-  }
-  ScrollTrigger.create({
-    trigger: '.story-sec', start: 'top top', end: '+=200%', pin: true, scrub: true,
-    onUpdate: function(self){
-      var i = Math.min(2, Math.floor(self.progress * 3));
-      showStep(i);
-      var seg = (self.progress * 3) - Math.floor(self.progress * 3);
-      gsap.set('#sBar' + Math.min(2, Math.floor(self.progress * 3)), { scaleX: seg });
-    }
-  });
-
-  /* ---------- Scroll reveals ---------- */
-  gsap.utils.toArray('.reveal').forEach(function(el){
-    gsap.fromTo(el, { opacity: 0, y: 44 }, {
-      opacity: 1, y: 0, duration: 0.9, ease: 'power3.out',
-      scrollTrigger: { trigger: el, start: 'top 85%' }
-    });
-  });
-  gsap.set('.reveal-card', { opacity: 0 });
-  ScrollTrigger.batch('.reveal-card', {
-    start: 'top 90%',
-    onEnter: function(batch){
-      gsap.fromTo(batch, { opacity: 0, y: 44 }, { opacity: 1, y: 0, duration: 0.85, stagger: 0.1, ease: 'power3.out', overwrite: true });
-    }
-  });
-
-  /* ---------- Parallax on the studio photo ---------- */
-  gsap.to('#parallaxImg', { yPercent: -18, ease: 'none',
-    scrollTrigger: { trigger: '.parallax-frame', start: 'top bottom', end: 'bottom top', scrub: true } });
-
-  /* ---------- Footer outline word breathes in ---------- */
-  gsap.from('.big-word', { yPercent: 34, opacity: 0, duration: 1, ease: 'power3.out',
-    scrollTrigger: { trigger: '.big-word', start: 'top 94%' } });
 })();
 </script>
 </body>
